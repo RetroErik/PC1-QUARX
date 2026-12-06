@@ -1,8 +1,13 @@
-# QUARX for the Olivetti Prodest PC1
+# QUARX — Olivetti Prodest PC1 Port
 
-An unofficial DOS port of David Murray's fast-action puzzle game. It uses the
-Yamaha V6355D's hidden **160×200, 16-color** mode, with C64 artwork, animated
-plasma in the playfield, and music and effects through the PC speaker.
+An unofficial DOS port of David Murray's fast-action puzzle game for the
+Olivetti Prodest PC1, using the Yamaha V6355D's hidden **160×200, 16-color**
+mode, C64 artwork, animated plasma, and PC-speaker audio.
+
+By **Retro Erik** — [YouTube: Retro Hardware and Software](https://www.youtube.com/@RetroErik)
+
+![Olivetti Prodest PC1](https://img.shields.io/badge/Platform-Olivetti%20Prodest%20PC1-blue)
+![Release status](https://img.shields.io/badge/Release-permission%20pending-orange)
 
 | Title screen | Gameplay |
 | --- | --- |
