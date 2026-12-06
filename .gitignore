@@ -1,0 +1,16 @@
+/bin/
+/build/
+__pycache__/
+/stderr.txt
+/stdout.txt
+
+# Keep VM images and emulator configuration out of the repository.
+*.img
+*.vhd
+*.vhdx
+/86box*.cfg
+
+# Local emulator test setup (not required to build or run QUARX).
+/tools/box_test.py
+/tools/dosbox_test.py
+/tools/vhdput.py
