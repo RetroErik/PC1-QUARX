@@ -7,7 +7,7 @@ mode, C64 artwork, animated plasma, and PC-speaker audio.
 By **Retro Erik** — [YouTube: Retro Hardware and Software](https://www.youtube.com/@RetroErik)
 
 ![Olivetti Prodest PC1](https://img.shields.io/badge/Platform-Olivetti%20Prodest%20PC1-blue)
-[![Distribution with permission](https://img.shields.io/badge/Distribution-with%20permission-brightgreen)](#distribution-permission)
+[![Permission to publish and distribute granted](https://img.shields.io/badge/Permission-granted-brightgreen)](#permission-to-publish-and-distribute)
 
 ## Screenshots from an original Olivetti Prodest PC1
 
@@ -125,15 +125,20 @@ Artwork, sprites, and font are from the C64 version. The PC-speaker arrangements
 follow the melody channel of the Apple II Mockingboard tunes supplied with the
 Tandy port.
 
-## Distribution permission
+## Permission to publish and distribute
 
 In an email dated 6 December 2026, David Murray gave Retro Erik permission to
 distribute the Olivetti Prodest PC1 port of QUARX wherever he chooses. David
 also offered to host the port in the shareware downloads section of his website.
 
+In a follow-up email, David confirmed that Retro Erik may publish the port's
+source code on GitHub, including the code adapted from Paul Shoemaker's
+Tandy 1000 port.
+
 ## Copyright and licensing
 
 The respective copyright holders retain their rights to QUARX, its code,
 artwork, music, and other game assets. The source is provided for study and
-technical reference. David Murray's permission to distribute this port does
-not grant others a license to reuse or redistribute third-party material.
+technical reference. David Murray's permission for Retro Erik to publish
+and distribute this port does not grant others a license to reuse or
+redistribute third-party material.
