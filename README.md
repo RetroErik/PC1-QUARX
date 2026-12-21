@@ -9,6 +9,13 @@ By **Retro Erik** — [YouTube: Retro Hardware and Software](https://www.youtube
 ![Olivetti Prodest PC1](https://img.shields.io/badge/Platform-Olivetti%20Prodest%20PC1-blue)
 [![Permission to publish and distribute granted](https://img.shields.io/badge/Permission-granted-brightgreen)](#permission-to-publish-and-distribute)
 
+## Releases
+
+**[Download QUARX v1.0 for the Olivetti PC1 (ZIP)](https://github.com/RetroErik/PC1-QUARX/releases/download/v1.0/QUARX.zip)** · [All releases](https://github.com/RetroErik/PC1-QUARX/releases)
+
+The ZIP contains `QUARX.COM` and [README.TXT](README.TXT). The optional
+Tandy build is available by compiling from source.
+
 ## Screenshots from an original Olivetti Prodest PC1
 
 | Title screen | Level 1 gameplay |
@@ -18,9 +25,6 @@ By **Retro Erik** — [YouTube: Retro Hardware and Software](https://www.youtube
 For comparison, see the 86Box captures of the [title screen](screenshots/title.png) and [gameplay](screenshots/gameplay.png).
 
 ## Run
-
-The PC1 release ZIP contains only `QUARX.COM` and [README.TXT](README.TXT).
-The optional Tandy build is available by compiling from source.
 
 - **Olivetti PC1:** Boot DOS and run `QUARX.COM`.
 - **86Box:** Use a build that includes [V6355D hidden-mode support](https://github.com/86Box/86Box/pull/8135).
