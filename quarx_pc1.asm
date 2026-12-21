@@ -3,14 +3,16 @@
 ;*      QUARX  -  Olivetti Prodest PC1 version, 160x200x16 (V6355D hidden mode) *
 ;*                                                                              *
 ;*      Original game by David Murray a.k.a. The 8-Bit Guy                      *
-;*      Game logic from the Tandy 1000 port by Paul Shoemaker (quarx320.asm)    *
-;*      Graphics, font and palette taken from the C64 version                   *
+;*      Tandy 1000 game logic and plasma by Paul Shoemaker (quarx320.asm)       *
+;*      C64 pixel art by Piotr Radecki                                         *
+;*      Original music by Noelle Amelie Aman                                    *
+;*      Olivetti Prodest PC1 port by Retro Erik                                 *
 ;*                                                                              *
 ;*      - video : 160x200x16, 4bpp packed, 2 interleaved 8K banks at B800h      *
 ;*                (assemble with -dTANDY for Tandy/PCjr mode 8 in DOSBox)       *
 ;*      - sound : PC speaker music and effects                                  *
 ;*      - input : keyboard (own INT 9 hook, chained to the BIOS)                *
-;*      Retro Erik confirmed QUARX.COM works on an original Olivetti PC1.       *
+;*      Confirmed working on original Olivetti Prodest PC1 hardware.            *
 ;*                                                                              *
 ;*      Build: python tools\mkassets.py                                         *
 ;*             python tools\vt2pcs.py                                           *
@@ -2061,14 +2063,17 @@ String_9	db	"START GAME     ",0
 String_10	db	"CHANGE BLOCKSET",0
 String_11	db	"SET DIFFICULTY ",0
 
-String_Table	dw	String_1,String_2,String_3,String_4,String_5,String_6,String_7,String_8
+String_Table	dw	String_1,String_2,String_3,String_4,String_5,String_6
+		dw	Music_Credit,Composer_Name,String_7,String_8
 CREDIT_ENTRIES	equ	($-String_Table)/2
 String_1	db	"ORIGINAL GAME",0
 String_2	db	"DAVID MURRAY",0
 String_3	db	"TANDY 1000 PORT",0
 String_4	db	"PAUL SHOEMAKER",0
-String_5	db	"GRAPHICS FROM",0
-String_6	db	"THE C64 VERSION",0
+String_5	db	"C64 PIXEL ART",0
+String_6	db	"PIOTR RADECKI",0
+Music_Credit	db	"ORIGINAL MUSIC",0
+Composer_Name	db	"NOELLE AMELIE AMAN",0
 String_7	db	"OLIVETTI PC1 PORT",0
 String_8	db	"RETRO ERIK",0
 
