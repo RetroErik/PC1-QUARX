@@ -10,6 +10,7 @@
 ;*                (assemble with -dTANDY for Tandy/PCjr mode 8 in DOSBox)       *
 ;*      - sound : PC speaker music and effects                                  *
 ;*      - input : keyboard (own INT 9 hook, chained to the BIOS)                *
+;*      Retro Erik confirmed QUARX.COM works on an original Olivetti PC1.       *
 ;*                                                                              *
 ;*      Build: python tools\mkassets.py                                         *
 ;*             python tools\vt2pcs.py                                           *

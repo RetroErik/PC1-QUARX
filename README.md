@@ -9,11 +9,13 @@ By **Retro Erik** — [YouTube: Retro Hardware and Software](https://www.youtube
 ![Olivetti Prodest PC1](https://img.shields.io/badge/Platform-Olivetti%20Prodest%20PC1-blue)
 ![Release status](https://img.shields.io/badge/Release-permission%20pending-orange)
 
-| Title screen | Gameplay |
-| --- | --- |
-| ![QUARX title screen with the Retro Erik port credit](screenshots/title.png) | ![QUARX gameplay showing the animated playfield and next piece](screenshots/gameplay.png) |
+## Screenshots from an original Olivetti Prodest PC1
 
-Screenshots captured in 86Box.
+| Title screen | Level 1 gameplay |
+| --- | --- |
+| ![QUARX title menu with the Olivetti PC1 port credit to Retro Erik](screenshots/Quarx%20title%20real%20HW.png) | ![Three blocks falling in the center of the playfield with the next piece shown on the right](screenshots/QUARX%20gameplay%20real%20HW.png) |
+
+For comparison, see the 86Box captures of the [title screen](screenshots/title.png) and [gameplay](screenshots/gameplay.png).
 
 ## Run
 
@@ -24,7 +26,9 @@ Screenshots captured in 86Box.
 - **DOSBox:** Use `QUARXT.COM` with `machine=tandy` and `pcspeaker=true`.
   Standard DOSBox does not emulate the PC1's V6355D mode.
 
-The PC1 build has been tested in 86Box; testing on real PC1 hardware is pending.
+Retro Erik confirmed that `QUARX.COM` works on an original Olivetti Prodest PC1.
+The PC1 build writes to video segment `B800h` in hidden 160×200×16 mode.
+The PC1 build has also been tested in 86Box.
 
 ## Controls
 
